@@ -1,0 +1,10 @@
+streamlit
+ultralytics
+pytesseract
+pillow
+pandas
+opencv-python
+scikit-learn
+numpy
+pdf2image
+Faker

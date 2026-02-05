@@ -1,0 +1,6 @@
+path: ./yolo_dataset
+train: images/train
+val: images/val
+
+nc: 4
+names: ['seller_name', 'invoice_date', 'invoice_number', 'total_amount']

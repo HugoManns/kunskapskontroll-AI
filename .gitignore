@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project Specific - Large Data & Processed Files
+KUNSKAPSKONTROLL_DEL_2/Dataset/
+KUNSKAPSKONTROLL_DEL_2/processed/
+KUNSKAPSKONTROLL_DEL_2/yolo_dataset/
+KUNSKAPSKONTROLL_DEL_2/runs/
+
+# Optional: Ignore other model checkpoints but keep best.pt
+*.pt
+!KUNSKAPSKONTROLL_DEL_2/best.pt
+# If you want to keep the base models (yolov8m.pt etc) used for training/fallback, comment out the line below
+!KUNSKAPSKONTROLL_DEL_2/yolov8*.pt
